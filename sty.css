@@ -1,0 +1,73 @@
+body { margin: 0; font-family: Arial; background: #f5f5f5; }
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #111;
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background: url('../images/banner.jpg') center/cover no-repeat;
+  padding: 120px;
+  text-align: center;
+  color: white;
+  background-color: #333;
+}
+
+.products {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+
+}
+
+.product-card {
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+  width: 30%;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  width: 350px;
+  margin: 20px auto;
+  border-radius: 6px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+}
+
+button {
+  padding: 10px;
+  background: #111;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+h2 {
+  text-align: center;
+}
